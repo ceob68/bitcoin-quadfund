@@ -1,9 +1,9 @@
 import { Blockchain } from '@btc-vision/btc-runtime/runtime';
 import { revertOnError } from '@btc-vision/btc-runtime/runtime/abort/abort';
-import { PerpForge } from './contracts/PerpForge';
+import { QuadFund } from './contracts/QuadFund';
 
-Blockchain.contract = (): PerpForge => {
-    return new PerpForge();
+Blockchain.contract = (): QuadFund => {
+    return new QuadFund();
 };
 
 export * from '@btc-vision/btc-runtime/runtime/exports';
